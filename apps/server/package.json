@@ -12,7 +12,7 @@
     "@arena/mars-world": "workspace:*",
     "@arena/replay": "workspace:*",
     "@arena/scoring": "workspace:*",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "yaml": "^2.9.1"
   }
 }
